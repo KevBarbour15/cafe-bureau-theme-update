@@ -26,6 +26,7 @@
         },
         "cafe_hours_Mgkbzp": {
           "type": "cafe_hours",
+          "disabled": true,
           "settings": {
             "day": "Monday",
             "hours": "8:00AM - 6:00PM"
@@ -33,6 +34,7 @@
         },
         "cafe_hours_mF8aWD": {
           "type": "cafe_hours",
+          "disabled": true,
           "settings": {
             "day": "Friday",
             "hours": "8:00AM - 6:00PM"
@@ -40,6 +42,7 @@
         },
         "cafe_hours_UakGaG": {
           "type": "cafe_hours",
+          "disabled": true,
           "settings": {
             "day": "Saturday",
             "hours": "10:00AM - 6:00PM"
@@ -47,6 +50,7 @@
         },
         "cafe_hours_EK3bcp": {
           "type": "cafe_hours",
+          "disabled": true,
           "settings": {
             "day": "Sunday",
             "hours": "10:00AM - 6:00PM"
@@ -65,9 +69,9 @@
         "gate_overlay_desktop": "shopify://shop_images/bottomofgate_5ea66f0d-dead-48cd-840d-9a66e628403c.png",
         "cafe_home_heading": "~ No Bad Days~",
         "cafe_home_subheading": "By Creatives, For Creatives",
-        "cafe_home_text": "Inspired by the arts, music, and culture we design clothes for everyday people that keep every city creative, inspired, and on the move.\n\nOur flagship in the heart of Williamsburg Brooklyn is the manifestation of building community one relationship at a time with the goal to be a conduit for creativity for all the amazing people in our community. Stop by during regular store hours or during one of our many events.",
-        "cafe_location": "251 Grand St.\nBrooklyn, NY 11211",
-        "cafe_location_url": "https://www.google.com/maps?rlz=1C5CHFA_enUS791US791&gs_lcrp=EgZjaHJvbWUqFQgBEC4YJxivARjHARiABBiKBRiOBTIGCAAQRRg7MhUIARAuGCcYrwEYxwEYgAQYigUYjgUyEwgCEC4YgwEYxwEYsQMY0QMYgAQyBggDEEUYPDIGCAQQRRg8MgYIBRBFGDwyBggGEEUYPDIGCAcQRRg80gEIMzI0MGowajeoAgCwAgA&um=1&ie=UTF-8&fb=1&gl=us&sa=X&geocode=KV1VaElMWcKJMSlg0Qbz9WHx&daddr=251+Grand+St,+Brooklyn,+NY+11211"
+        "cafe_home_text": "Inspired by the arts, music, and culture we design clothes for everyday people that keep every city creative, inspired, and on the move.\n\nWhile we've closed the doors to our Williamsburg flagship, we're not going anywhere (well, technically we are). We're working on our next chapter and will soon be opening an appointment-only showroom. Same clothes, same creative community, just slightly more exclusive office hours. Stay tuned.",
+        "cafe_location": "",
+        "cafe_location_url": ""
       }
     },
     "main_cafe_upcoming_events_JrXjPY": {
